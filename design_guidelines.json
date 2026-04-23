@@ -1,0 +1,117 @@
+{
+  "theme": "light",
+  "archetype": "3 (Pastel & Soft)",
+  "vibe": "Welcoming, feminine, premium but approachable, neighbourhood beauty bestie.",
+  "colors": {
+    "background": {
+      "primary": "bg-stone-50",
+      "secondary": "bg-rose-50",
+      "accent": "bg-[#FAF9F6]",
+      "card": "bg-white"
+    },
+    "text": {
+      "primary": "text-stone-900",
+      "secondary": "text-stone-600",
+      "accent": "text-rose-600",
+      "rose_gold": "text-[#D4AF37]"
+    },
+    "border": {
+      "subtle": "border-stone-200",
+      "accent": "border-rose-200"
+    },
+    "button": {
+      "primary": "bg-rose-400 hover:bg-rose-500 text-white",
+      "outline": "border border-stone-300 hover:border-stone-800 text-stone-900"
+    }
+  },
+  "typography": {
+    "font_family": {
+      "headings": "font-serif",
+      "body": "font-sans"
+    },
+    "specific_fonts": {
+      "headings": "Cormorant Garamond",
+      "body": "Outfit"
+    },
+    "sizes": {
+      "h1": "text-4xl sm:text-5xl lg:text-6xl tracking-tight leading-none",
+      "h2": "text-3xl sm:text-4xl tracking-tight",
+      "h3": "text-2xl",
+      "h4": "text-xl",
+      "body": "text-base sm:text-lg leading-relaxed",
+      "small": "text-sm uppercase tracking-widest"
+    }
+  },
+  "layout_spacing": {
+    "section_padding": "py-20 sm:py-24",
+    "container": "max-w-7xl mx-auto px-6 sm:px-8",
+    "grid_bento": "grid grid-cols-1 md:grid-cols-8 lg:grid-cols-12 gap-8",
+    "border_radius": "rounded-2xl sm:rounded-3xl",
+    "shadows": "shadow-[0_8px_30px_rgb(0,0,0,0.04)] hover:shadow-[0_8px_30px_rgb(0,0,0,0.08)]"
+  },
+  "components": {
+    "header": "Sticky nav with backdrop-blur-md, soft bg-white/70, subtle border-b border-stone-200. Clean script font for '&'.",
+    "hero": "Hero split or centered text over soft beige background. Floating 4.8 star badge rounded-full.",
+    "buttons": "Rounded-full for approachability. Smooth transitions. Soft hover states.",
+    "cards": "White background, generous p-8 padding, soft rounded-2xl, subtle shadow. Rose gold accent icons.",
+    "gallery_grid": "Asymmetric bento grid layout with mixing span-4, span-8 sizes. Rounded-2xl images."
+  },
+  "motion": {
+    "hover": "transition-all duration-300 ease-out",
+    "entrance": "fade-up with staggered delays for lists and grids",
+    "image_hover": "scale-105 transition-transform duration-700"
+  },
+  "media": {
+    "images": [
+      {
+        "category": "hero",
+        "url": "https://images.unsplash.com/photo-1760862652442-e8ff7ebdd2f8?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1NTJ8MHwxfHNlYXJjaHwyfHxsdXh1cnklMjBiZWF1dHklMjBzYWxvbiUyMGludGVyaW9yfGVufDB8fHx8MTc3NjkwODUzMHww&ixlib=rb-4.1.0&q=85",
+        "description": "Shelves with skincare products and bottles in a salon. Good for subtle, clean background"
+      },
+      {
+        "category": "interior",
+        "url": "https://images.pexels.com/photos/13068357/pexels-photo-13068357.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "description": "Sleek beauty salon interior with contemporary furniture"
+      },
+      {
+        "category": "service_hair",
+        "url": "https://images.pexels.com/photos/3993297/pexels-photo-3993297.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "description": "Woman getting hair styled/dyed"
+      },
+      {
+        "category": "service_facial",
+        "url": "https://images.pexels.com/photos/30809944/pexels-photo-30809944.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "description": "Skincare professional performing a soothing facial treatment"
+      },
+      {
+        "category": "gallery_1",
+        "url": "https://images.unsplash.com/photo-1762745101528-89eff3520dee?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjY2NzZ8MHwxfHNlYXJjaHwzfHx3b21hbiUyMGhhaXIlMjBzdHlsaW5nJTIwc2Fsb258ZW58MHx8fHwxNzc2OTA4NTMwfDA&ixlib=rb-4.1.0&q=85",
+        "description": "Young woman with hair rollers smiling"
+      },
+      {
+        "category": "gallery_2",
+        "url": "https://images.pexels.com/photos/7195799/pexels-photo-7195799.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "description": "Modern stylish beauty salon chairs"
+      }
+    ],
+    "icons": {
+      "library": "lucide-react"
+    }
+  },
+  "testing": {
+    "data_testid_rules": "All interactive elements (buttons, links, form inputs) must have data-testid attributes in kebab-case."
+  },
+  "instructions_to_main_agent": [
+    "Use custom HTML/Tailwind for layouts and sections, avoid generic Shadcn layout wrappers for the marketing page.",
+    "Use 'Cormorant Garamond' from Google Fonts for headings and 'Outfit' for body. Import in CSS or via standard Next.js approach.",
+    "Implement the 'U & Me' logo as text where the '&' is italicized and slightly larger/stylized to be a focal point.",
+    "Make the CTAs soft and rounded (e.g., rounded-full).",
+    "Gallery should use a Bento grid style (Tetris Grid Mode A), not a uniform square grid. E.g., combine row-span-2 and col-span variants.",
+    "Include a soft badge for '4.8★ with 510+ reviews' in the hero section.",
+    "Ensure generous padding inside sections and cards.",
+    "Do NOT use pure black or stark white. Rely on stone-50, rose-50, and stone-900.",
+    "Use lucide-react icons for service items, stars, and contact info.",
+    "Ensure the hero overlay is not too dark; use max bg-white/40 or light gradient overlay to maintain a soft feminine vibe.",
+    "For .js files, maintain clean functional components with data-testid attributes attached directly to interactive nodes."
+  ]
+}
