@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/u-and-me-salon-website/static/css/main.9f9591e2.css",
+    "main.js": "/u-and-me-salon-website/static/js/main.6ae50477.js",
+    "index.html": "/u-and-me-salon-website/index.html",
+    "main.9f9591e2.css.map": "/u-and-me-salon-website/static/css/main.9f9591e2.css.map",
+    "main.6ae50477.js.map": "/u-and-me-salon-website/static/js/main.6ae50477.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.9f9591e2.css",
+    "static/js/main.6ae50477.js"
+  ]
+}
